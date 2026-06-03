@@ -1,0 +1,12 @@
+﻿venv/
+env/
+.venv/
+.env
+data/*.csv
+data/*.json
+output/
+__pycache__/
+*.pyc
+*.pyo
+Thumbs.db
+desktop.ini
